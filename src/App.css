@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+.active-link {
+  border-bottom: 1px solid rgb(52, 105, 219);
+  opacity: 100;
+  width: 100%;
+  text-align: center;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.non-active-link {
+  opacity: 50%;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+.non-active-link:hover {
+  opacity: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.active-sidebar {
+  color: white;
+}
+
+.non-active-sidebar {
+  color: none;
+}
+
+.event-link {
+  /* w-full border-b-2 border-blue-500 p-2.5 */
+  cursor: pointer;
+  width: 100%;
+  opacity: 100%;
+  border-bottom: 2px solid rgb(27, 84, 209);
+  padding: 0.6rem;
+}
+
+.non-event-link {
+  opacity: 50%;
+  cursor: pointer;
+  width: 100%;
+  padding: 0.6rem;
+}
